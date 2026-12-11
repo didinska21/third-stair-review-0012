@@ -5,7 +5,9 @@
 [![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/didinska21/third-stair-review-0012/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
 A dog's one-line Yelp review of living with its owner: four stars, ear
-scratches on the third stair, and a forty-minute rant about his ex.
+scratches on the third stair, a forty-minute rant about his ex, and head
+tilts entered into evidence. Running the program writes the single
+158-character review line to `/output/entry.txt`.
 
 ## Run it
 
